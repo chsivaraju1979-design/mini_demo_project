@@ -1,2 +1,1 @@
-# mini_demo_project
-just basic
+# week1-ai-assignment

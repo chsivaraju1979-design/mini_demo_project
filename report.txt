@@ -1,0 +1,59 @@
+1. What is Artificial Intelligence (AI)?
+Ans)
+Artificial Intelligence (AI) is a branch of computer science that enables machines and computers to perform tasks that
+ normally require human intelligence. These tasks include learning, reasoning, problem-solving, decision-making, 
+understanding language, and recognizing images.
+Example: Voice assistants like Google Assistant and chatbots like ChatGPT use AI to understand and respond to users.
+
+2. Difference Between AI, Machine Learning, Generative AI, and Agentic AI?
+Ans)
+AI(Artificial Engineering):
+A broad field that makes machines intelligent.                                                                              
+Ex:Self-driving cars   
+                                                                                                        
+Machine Learning (ML):
+A subset of AI where systems learn from data and improve automatically.                      
+Ex:Spam email detection 
+                                                                                             
+Generative AI :
+AI that creates new content such as text, images, audio, or videos.                                      
+Ex:ChatGPT 
+                                                                                                                     
+Agentic AI:                             
+AI that can plan, make decisions, and perform tasks with minimal human guidance. 
+Ex:AI assistants that schedule meetings and send emails automatically.
+
+3. Explain Any  3 Open-Source AI Models from Hugging Face
+Ans)
+1. BLOOM:
+BLOOM is a multilingual language model that can generate text, answer questions, and assist in writing tasks. 
+It supports many languages and is freely available for research and development.
+
+2. BERT:
+BERT is used for understanding the meaning of text. It helps in tasks such as sentiment analysis,
+ text classification, and question answering.
+
+3. Stable Diffusion:
+Stable Diffusion is an AI model that creates images from text descriptions. Users can generate artwork,
+ illustrations, and designs by simply typing prompts.
+
+4. Difference Between Traditional Programming and AI-Assisted Development.
+Ans)
+| Traditional Programming                                  | AI-Assisted Development                     
+| --------------------------------------------------- | ------------------------------------------- 
+| Developers write all code manually.             | AI helps generate code suggestions.         
+| Follows predefined rules and logic.               | Learns patterns from large amounts of data. 
+| More time-consuming.                                       | Faster development process.                 
+| Errors must be found and fixed manually. | AI can help identify and fix errors.        
+| Limited to programmed instructions.          | Can provide intelligent recommendations.  
+
+5. Explain AI Hallucinations with an Example
+Ans)
+AI hallucination occurs when an AI system generates information that sounds correct but is actually false, inaccurate, or made up.
+ex:If a student asks an AI, "Who invented the computer?" the AI might incorrectly answer with a person who was not actually
+ the inventor.The response may sound convincing, but the information is wrong.
+It happens because:
+~Lack of accurate information
+~Misinterpretation of data
+~Predicting words based on patterns instead of facts.
+
